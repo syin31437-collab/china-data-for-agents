@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "apify-china-data": {
+      "type": "http",
+      "url": "https://mcp.apify.com?tools=alexsyin/china-trending-topics,alexsyin/weibo-scraper,alexsyin/china-app-rankings,alexsyin/guba-scraper"
+    }
+  }
+}
