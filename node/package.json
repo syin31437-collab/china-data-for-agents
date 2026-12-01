@@ -1,0 +1,20 @@
+{
+  "name": "china-data-for-agents",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Example Node.js clients for Alex Yin's China-data Apify Actors",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "trending": "node run-trending.js",
+    "weibo": "node run-weibo.js",
+    "app-rankings": "node run-app-rankings.js",
+    "guba": "node run-guba.js"
+  },
+  "dependencies": {
+    "apify-client": "^2.12.0"
+  }
+}
