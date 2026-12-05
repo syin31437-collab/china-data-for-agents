@@ -1,6 +1,6 @@
 # Weibo keyword / brand watch
 
-Use this after the Apify MCP server is connected (see `mcp/README.md`). Replace the keyword with a brand, product, or breaking topic. Keep `includeComments` off until you are ready to pay $0.003 per comment.
+Use this after the Apify MCP server is connected (see `mcp/README.md`). Replace the keyword with a brand, product, or breaking topic. Keep `includeComments` off until you are ready to pay $0.002 per comment.
 
 ---
 

@@ -9,11 +9,11 @@ If you use Claude Code, Cursor, or Claude Desktop, connect the hosted Apify MCP 
 | Actor | What an agent gets | PPE pricing | Store |
 | --- | --- | --- | --- |
 | **China Trending Topics** | Unified hot-search rows from Weibo, Baidu, Douyin, Zhihu, Bilibili, and Toutiao | **$0.001 / topic** + $0.00005 start. Failed boards and `onlyNew` skips are free. | [alexsyin/china-trending-topics](https://apify.com/alexsyin/china-trending-topics) |
-| **Weibo Scraper** | Public posts by keyword / `#hashtag#`, user timeline, or post URL, with optional comments | **$0.004 / post**, **$0.003 / comment**. Failed and already-seen items are free. | [alexsyin/weibo-scraper](https://apify.com/alexsyin/weibo-scraper) |
+| **Weibo Scraper** | Public posts by keyword / `#hashtag#`, user timeline, or post URL, with optional comments | **$0.003 / post**, **$0.002 / comment**. Failed and already-seen items are free. | [alexsyin/weibo-scraper](https://apify.com/alexsyin/weibo-scraper) |
 | **China App Rankings** | Apple CN, TapTap, and Xiaomi charts in one schema, with rank-change deltas | **$0.001 / row** + $0.00005 start. Failed or empty charts are free. | [alexsyin/china-app-rankings](https://apify.com/alexsyin/china-app-rankings) |
 | **Guba Scraper** | Eastmoney 股吧 posts and official A-share announcements (公告), optional full text and PDF links | **$0.003 / post**, **$0.001 / announcement** + $0.00005 start. Duplicates and failures are free. | [alexsyin/guba-scraper](https://apify.com/alexsyin/guba-scraper) |
 
-A full six-board trending snapshot is typically 150–220 topics (about $0.15–$0.22). A 20-post Weibo search with no comments is about $0.08. Start with the tiny inputs in the scripts below.
+A full six-board trending snapshot is typically 150–220 topics (about $0.15–$0.22). A 20-post Weibo search with no comments is about $0.06. Start with the tiny inputs in the scripts below.
 
 中文：这四个 Actor 从公开页面采集中国热搜、微博、应用商店榜单、东方财富股吧和 A 股公告，输出稳定 JSON，适合 MCP / Claude Code / Cursor 直接调用。无需登录。按成功写入的条目计费，失败和去重跳过的不收费。
 
@@ -67,19 +67,6 @@ python/     apify-client scripts, one per Actor
 node/       ESM apify-client scripts, one per Actor
 samples/    Real (short) JSON datasets from Apify cloud runs
 prompts/    Ready-to-paste agent prompts
-skills/     Agent skill (SKILL.md) that teaches an agent when and how to call the four Actors
-```
-
----
-
-## Agent skill
-
-[`skills/apify-china-social-market-data`](skills/apify-china-social-market-data/SKILL.md) is a `SKILL.md` for Claude Code, Cursor and other skill-aware agents. It tells the agent which of the four Actors to pick for a request, how to build a small first input, what the output fields are, and where the cost traps are. It follows the format of [apify/awesome-skills](https://github.com/apify/awesome-skills).
-
-To install it into a project with [`npx skills`](https://github.com/vercel-labs/skills):
-
-```bash
-npx skills add syin31437-collab/china-data-for-agents
 ```
 
 ---
