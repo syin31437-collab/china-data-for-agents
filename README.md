@@ -67,6 +67,19 @@ python/     apify-client scripts, one per Actor
 node/       ESM apify-client scripts, one per Actor
 samples/    Real (short) JSON datasets from Apify cloud runs
 prompts/    Ready-to-paste agent prompts
+skills/     Agent skill (SKILL.md) that teaches an agent when and how to call the four Actors
+```
+
+---
+
+## Agent skill
+
+[`skills/apify-china-social-market-data`](skills/apify-china-social-market-data/SKILL.md) is a `SKILL.md` for Claude Code, Cursor and other skill-aware agents. It tells the agent which of the four Actors to pick for a request, how to build a small first input, what the output fields are, and where the cost traps are. It follows the format of [apify/awesome-skills](https://github.com/apify/awesome-skills).
+
+To install it into a project with [`npx skills`](https://github.com/vercel-labs/skills):
+
+```bash
+npx skills add syin31437-collab/china-data-for-agents
 ```
 
 ---
